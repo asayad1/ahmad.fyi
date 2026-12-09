@@ -81,7 +81,7 @@
     "title": "AlexNet from Scratch",
     "description": "A ground-up reimplementation of AlexNet, the 2012 ImageNet-winning convolutional neural network that launched the deep learning era in computer vision. Rebuilt without high-level abstractions, covering the full architecture: five convolutional layers with ReLU activations, local response normalization, overlapping max-pooling, and three fully connected layers with dropout regularization. Trained on image classification benchmarks to reproduce the core results and gain a first-principles understanding of the design decisions that made AlexNet transformative.",
     "tags": ["From Scratch", "PyTorch", "CNN", "Computer Vision", "Image Classification"],
-    "link": "",
+    "link": "https://github.com/asayad1/AlexNet",
     "accent": ["#ef4444", "#f97316"],
     "image": "./src/assets/images/clawdia_alexnet.gif",
     "video": "",
